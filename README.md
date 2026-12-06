@@ -1,6 +1,8 @@
 # hybrid-track — compute-budgeted single-object tracking for microcontrollers
 
-> **Status: work in progress.** Core tracker, C port and evaluation are done; on-board timing for the 64×64 build is still being measured.
+> **Status: work in progress — still in the testing phase.** So far the tracker has only been evaluated offline on
+> recorded benchmark video (OTB2015); it has not yet been tried in a real-world setting with a live camera.
+> On-board timing for the 64×64 build is also still being measured.
 
 A class-agnostic single-object tracker designed for microcontroller budgets (STM32 Cortex-M), with a
 Python research prototype, a dependency-free C port, and on-board / hardware-in-the-loop validation.
