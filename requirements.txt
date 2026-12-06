@@ -1,0 +1,4 @@
+numpy
+opencv-python
+# optional, only for hil_host.py with a real board:
+# pyserial

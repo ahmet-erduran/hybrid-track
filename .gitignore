@@ -1,0 +1,14 @@
+# datasets (download separately, see README)
+data/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# C build outputs
+c/build/
+
+# private notes / planning
+gptnin yorumu.txt
+Hybrid Tracking Timeline Plan.pdf

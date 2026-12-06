@@ -1,0 +1,6 @@
+EXPORTS
+    ht_hil_init
+    ht_hil_feed
+    ht_hil_poll
+    ht_hil_host_read
+    ht_hil_ram_bytes

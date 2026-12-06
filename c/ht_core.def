@@ -1,0 +1,5 @@
+EXPORTS
+    ht_sizeof
+    ht_static_bytes
+    ht_init_p
+    ht_update_p
