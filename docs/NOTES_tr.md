@@ -247,7 +247,7 @@ deterministik olacaktır.
 Kamerasız ölçüm ve doğrulama programı: test kareleri ve PC'de hesaplanmış beklenen sonuçlar
 flash'a gömülü (`ht_testdata.h`, `make_testdata.py` üretir). Kartta her kareyi DWT çevrim
 sayacıyla zamanlar, sonucu PC ile karşılaştırır ve seri porttan yazar. Adım adım kurulum ve
-kart önerisi: [`c/port/README_STM32.md`](c/port/README_STM32.md).
+kart önerisi: [`c/port/README_STM32.md`](../c/port/README_STM32.md).
 
 PC'de aynı program (`c\build\ht_mcu_bench_host.exe`) çalıştırıldı: PC sonucuyla konum farkı
 0.000 piksel, kademe uyuşmazlığı 0, `SONUC: GECTI`.
@@ -256,7 +256,7 @@ PC'de aynı program (`c\build\ht_mcu_bench_host.exe`) çalıştırıldı: PC son
 Laptop kamerası ya da video, USB üzerinden 160×120 gri kare olarak karta gönderilir; kart
 32×32 pencereli takipçiyi (`HT_N=32`) çalıştırır, kutuyu ve çevrim sayısını geri yollar; PC
 aynı kareyi kendi C kopyasında çalıştırıp karşılaştırır. Kartta ~47 KB RAM. Kurulum:
-[`c/port/README_F401.md`](c/port/README_F401.md). Kart olmadan: `python hil_host.py --loopback`
+[`c/port/README_F401.md`](../c/port/README_F401.md). Kart olmadan: `python hil_host.py --loopback`
 (kart kodu PC'de taklit edilir; test dizilerinde fark 0.0000 px). 32×32 pencere geliştirme
 setinde 64×64'e göre AUC −0.076 ± 0.034 kaybettiriyor; bu bir donanım ölçüm sürümü, ürün ayarı değil.
 
